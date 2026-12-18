@@ -112,11 +112,20 @@
 #hero-blend-slider:disabled{opacity:.4;cursor:default}
 
 
+@media(min-width:1101px){
+ .hero-copy,.hero-showcase{align-self:end}
+ .hero-brand-mark{width:144px;height:144px;margin-bottom:-23px}
+ .hero-paper-title{font-size:28px;line-height:1.2}
+ .hero-paper-subtitle{margin-top:6px;line-height:1.55}
+ .hero-venue{margin-top:.6em;font-size:1.25rem}
+ .hero-authorship,.hero-links{margin-top:10px}
+ .hero-explore{padding-top:8px}
+}
 @media(min-width:1500px){
  .hero.hero-interactive{max-width:1160px;grid-template-columns:360px minmax(0,1fr);gap:40px;padding-top:38px}
- .hero-brand-mark{width:198px;height:198px;margin:0 0 -33px 9px}
+ .hero-brand-mark{width:172px;height:172px;margin:0 0 -28px 9px}
  .hero.hero-interactive h1{font-size:102px}
- .hero-paper-title{font-size:32px}
+ .hero-paper-title{font-size:30px}
  .hero-showcase{--hero-input-width:104px;padding:18px 18px 0}
 }
 @media(min-width:861px) and (max-width:1100px){
