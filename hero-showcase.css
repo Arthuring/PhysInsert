@@ -11,6 +11,13 @@
 .hero-interactive h1 svg{position:absolute;bottom:-8px;left:4%;width:96%;height:18px;fill:none;stroke:#b5caa0;stroke-width:2.6;stroke-linecap:round}
 .hero-paper-title{font-family:var(--hand);font-size:30px;line-height:1.27;color:#61564a}
 .hero-paper-subtitle{font-size:13px;line-height:1.7;margin-top:10px;max-width:320px;color:#837668}
+.hero-venue{margin-top:.95em;font:400 clamp(1.25rem,1.85vw,1.5rem)/1.2 var(--hand);color:var(--ink)}
+.hero-venue span{position:relative;display:inline-block;font-weight:700;padding:.08em .44em;border-radius:.52em;background:#fde7bc;white-space:nowrap}
+.hero-venue svg{fill:#fbefd5;stroke:#e3b75c;stroke-linejoin:round;overflow:visible}
+.venue-star{width:1em;height:1.11em;vertical-align:-.19em;margin-right:.32em;stroke-width:5%}
+.venue-rays{position:absolute;top:-.78em;width:.78em;height:.91em;stroke-width:5.5%;pointer-events:none}
+.venue-rays:first-of-type{left:-.48em;transform:scaleX(-1)}
+.venue-rays:last-of-type{right:-.48em}
 .hero-authorship{margin-top:14px;padding-left:12px;border-left:2px solid #c2d4ae;text-align:left}
 .hero-author-list{list-style:none;display:grid;grid-template-columns:repeat(4,max-content);gap:6px 10px;margin:0;padding:0;font-family:ByteSans,Arial,sans-serif;font-size:12.5px;line-height:1.55;font-weight:500;color:#695849}
 .hero-author-list li{white-space:nowrap}
